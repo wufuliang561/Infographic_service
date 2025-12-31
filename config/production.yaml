@@ -1,0 +1,11 @@
+server:
+  port: 3000
+  host: 0.0.0.0
+
+logger:
+  level: info
+  pretty: false
+
+rendering:
+  defaultWidth: 1200
+  defaultHeight: 900
